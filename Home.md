@@ -9,7 +9,7 @@ Recommendations:
 * [Composer](https://formulae.brew.sh/formula/composer) installed locally to speed up commands.
 * If you did not install Composer, you can use [Docker](https://docs.docker.com/engine/install/)
 
-Replace composer in the following commands with docker run --rm -i --tty -v $PWD:/app composer
+Replace composer in the following commands with `docker run --rm -i --tty -v $PWD:/app composer`
 
 Install Drupal composer based project:
 
