@@ -37,5 +37,5 @@ Here is an example set of commands to update dependencies:
 
 # Working with scaffolded files
 
-[core-composer-scaffolding](https://github.com/drupal/core-composer-scaffold) provides many approaches if you want to change how the scaffolding works. Besides what was referenced about about altering scaffolded files, you can also [define your own](https://github.com/drupal/core-composer-scaffold?tab=readme-ov-file#defining-scaffold-files) or [exclude specific files](https://github.com/drupal/core-composer-scaffold?tab=readme-ov-file#excluding-scaffold-files) from being scaffolded.
+[core-composer-scaffolding](https://github.com/drupal/core-composer-scaffold) provides many approaches if you want to change how the scaffolding works. Besides what was referenced above about altering scaffolded files, you can also [define your own](https://github.com/drupal/core-composer-scaffold?tab=readme-ov-file#defining-scaffold-files) or [exclude specific files](https://github.com/drupal/core-composer-scaffold?tab=readme-ov-file#excluding-scaffold-files) from being scaffolded.
 
