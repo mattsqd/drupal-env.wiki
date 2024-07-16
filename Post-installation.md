@@ -19,6 +19,7 @@ This project uses [core-composer-scaffolding](https://github.com/drupal/core-com
 This will update all your dependencies then run scaffolding for both Drupal core and Drupal env: `composer update && ./robo.sh drupal-env:scaffold-all`
 
 You'll note that if you've made any changes to scaffolded files, those will now show up as a Git modification. That's why it's important that if you change the scaffolding, that you call out (add comments) those places so you know which are changes you want to accept versus changes you want to revert.
+**Note:** Instead of modifying scaffolded files directly, you [can append or patch them](https://github.com/drupal/core-composer-scaffold?tab=readme-ov-file#altering-scaffold-files). This might be more work to setup but will save time in confusion later.
 
 Here is an example set of commands to update dependencies:
 
@@ -34,11 +35,7 @@ Here is an example set of commands to update dependencies:
 * Re-run scaffolding: `./robo.sh drupal-env:scaffold-all`
 * Revert any manually changes scaffolded files and commit any other changes to scaffolding (BE EXTRA CAUTIOUS ABOUT .gitignore, that can really get messed up)
 
+# Working with scaffolded files
 
-
-
-
-
-
-
+[core-composer-scaffolding](https://github.com/drupal/core-composer-scaffold) provides many approaches if you want to change how the scaffolding works. Besides what was referenced about about altering scaffolded files, you can also [define your own](https://github.com/drupal/core-composer-scaffold?tab=readme-ov-file#defining-scaffold-files) or [exclude specific files](https://github.com/drupal/core-composer-scaffold?tab=readme-ov-file#excluding-scaffold-files) from being scaffolded.
 
