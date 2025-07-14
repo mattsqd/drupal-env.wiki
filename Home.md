@@ -59,6 +59,8 @@ Now commit everything.
 
 You are now ready to install local and remote environments.
 
-Note: When running this for the first time, it will ask you for a different version of PHP.
+Notes:
+* When running this for the first time, it will ask you for a different version of PHP.
+* You will create the environment which will install composer in the project, when you have the option to choose where composer lives, make sure you choose 'Local Machine' since the local environment does not exist yet.
 
 `./robo.sh common-admin:init`
