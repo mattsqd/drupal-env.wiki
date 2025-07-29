@@ -129,9 +129,8 @@ composer require "mattsqd/drupal-env:2.x-dev"
 ```
 
 You will see the notice:
-_
+
 Not scaffolding files for `mattsqd/drupal-env`, because it is not listed in the element `extra.drupal-scaffold.allowed-packages` in the root-level composer.json file.
-_
 
 This is expected, continue with the next step.
 
