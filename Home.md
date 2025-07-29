@@ -101,7 +101,7 @@ Stop those files from scaffolding:
 
 ```
 jq --indent 4 '
-  .extra["drupal-scaffold"]["file-mapping"] += {
+  .extra["drupal-env"]["file-mapping"] += {
     "[web-root]/.gitignore": false,
     "[project-root]/.gitignore": false
   }
