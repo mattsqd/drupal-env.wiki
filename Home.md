@@ -49,6 +49,12 @@ To install Drupal 10
 composer create-project drupal/recommended-project:^10 --ignore-platform-reqs --no-install [NAME]
 ```
 
+To install latest Drupal version
+
+```
+composer create-project drupal/recommended-project --ignore-platform-reqs --no-install [NAME]
+```
+
 ### Move into the newly created project
 
 ```
