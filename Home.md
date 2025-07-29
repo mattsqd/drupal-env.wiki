@@ -125,7 +125,7 @@ Do not initialize a git repository until the step asks for it.
 Install this package:
 
 ```
-composer require "mattsqd/drupal-env:dev-main"
+composer require "mattsqd/drupal-env:2.x-dev"
 ```
 
 You will see the notice:
