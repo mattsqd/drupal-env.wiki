@@ -137,7 +137,7 @@ This is expected, continue with the next step.
 Run the scaffolding (accept the cweagans/composer-patches added to plugins prompt):
 
 ```
-vendor/bin/robo drupal-env:scaffold](drupal-env:enable-scaffold
+vendor/bin/robo drupal-env:enable-scaffold
 ```
 
 This will allow the Drupal Env project to scaffold its files. These scaffold files will be added to various parts of the project. If you are [`.gitignore`ing scaffolded files](https://www.drupal.org/docs/develop/using-composer/using-drupals-composer-scaffold#toc_11), and you would like to edit one or more of the files, follow [this guide](https://www.drupal.org/docs/develop/using-composer/using-drupals-composer-scaffold#toc_6) to exclude them from being scaffolded so that you may commit them.
